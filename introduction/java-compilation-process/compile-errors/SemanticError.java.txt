@@ -1,0 +1,6 @@
+public class SemanticError {
+    void m() {
+        int age = "twenty-five";      // wrong type
+        System.out.println(score);    // never declared
+    }
+}

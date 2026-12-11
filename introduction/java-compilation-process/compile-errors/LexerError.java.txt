@@ -1,0 +1,3 @@
+public class LexerError {
+    int x = 0xFF_GG;   // 'G' is not a hex digit
+}

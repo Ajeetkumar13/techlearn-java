@@ -1,0 +1,5 @@
+public class ParserError {
+    void m(int a) {
+        int sum = a +;   // missing right operand
+    }
+}
